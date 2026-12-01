@@ -11,6 +11,9 @@ The testing version is used to check new changes before they go to production. I
 - **Don't edit files here.** Make any code changes in benefit-app instead.
 - **Not updated or not working?** Check the latest run of the **Deploy Scalingo testing** workflow under the **Actions** tab in benefit-app.
 
+## Why a separate org and repo for testing?
+GitHub gives each organization only one `github.io` address. A new organization for testing was created so that testing and production frontends have different addresses. This keeps the two environments isolated: deployments to one don't affect the other, and logins and browser data aren't shared between them.
+
 ## How it gets updated
 
 **Updates happen automatically. Nobody needs to do anything in this repository.**
