@@ -12,7 +12,7 @@ The testing version is used to check new changes before they go to production. I
 - **Not updated or not working?** Check the latest run of the **Deploy Scalingo testing** workflow under the **Actions** tab in benefit-app.
 
 ## Why a separate org and repo for testing?
-GitHub gives each organization only one `github.io` address. A new organization for testing was created so that testing and production frontends have different addresses. This keeps the two environments isolated: deployments to one don't affect the other, and logins and browser data aren't shared between them.
+GitHub gives each organization only one `github.io` address. This organization was created for testing so that the testing and production frontends have different addresses. The production frontend is published from the [fisma-benefit-app/benefit-app](https://github.com/fisma-benefit-app/benefit-app) repository, while the testing frontend is published from this repository. This keeps the two environments isolated: deployments to one don't affect the other, and logins and browser data aren't shared between them. The code for both still lives in benefit-app.
 
 ## How it gets updated
 
