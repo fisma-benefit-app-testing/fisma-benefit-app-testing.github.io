@@ -7,6 +7,7 @@ The testing version is used to check new changes before they go to production. I
 
 ## Please note
 
+- **Don't change repo name.** It's the testing site's address.
 - **Don't edit files here.** Make any code changes in benefit-app instead.
 - **Not updated or not working?** Check the latest run of the **Deploy Scalingo testing** workflow under the **Actions** tab in benefit-app.
 
